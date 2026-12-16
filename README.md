@@ -25,7 +25,7 @@ Add `-g` for a global (user-level) install, or `--copy` to copy instead of symli
 
 - **git-commit-messages** — Conventional Commits subject lines and commit bodies.
 - **technical-writing** — Documentation and explanations in Simplified Technical English plus the Google developer docs style.
-- **full-code-review** — Runs the standard multi-axis review and the strict thermo-nuclear review, then merges the findings.
+- **full-code-review** — Runs the standard multi-axis review and the strict thermo-nuclear review, merges the findings, and assigns a 1–5 severity score based on blast radius and engineering best practices.
 - **thermo-nuclear-code-quality-review** — Extremely strict maintainability review: structural simplification, the 1k-line rule, and spaghetti growth.
 
 ## Dependencies
